@@ -1,0 +1,28 @@
+{
+  "name": "agent-jojo-web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent JoJo Web — Vue3 monorepo for AI Agent orchestration",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter \"./packages/*\" run dev",
+    "build": "pnpm -r --filter \"./packages/*\" run build",
+    "lint": "eslint . --max-warnings0",
+    "format": "prettier --write \"**/*.{ts,vue,js,mjs,json,md,css,html}\" --ignore-path .prettierignore",
+    "format:check": "prettier --check \"**/*.{ts,vue,js,mjs,json,md,css,html}\" --ignore-path .prettierignore",
+    "typecheck": "pnpm -r run typecheck",
+    "test": "pnpm -r run test",
+    "clean": "pnpm -r exec rimraf dist .turbo node_modules/.cache"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "prettier": "^3.4.2",
+    "typescript": "^5.6.3",
+    "vue-tsc": "^2.1.10"
+  }
+}
